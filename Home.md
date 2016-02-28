@@ -1,6 +1,6 @@
 # Tables 
 
-List of tables in this application
+List of tables in this application:
 * Users
 * Roles
 * Users_Roles
@@ -9,5 +9,6 @@ List of tables in this application
 * Operations
 * Roles_Permissions
 
+Audit section:
 * Audits
 * Logon_Errors
