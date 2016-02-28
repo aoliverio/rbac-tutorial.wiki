@@ -8,6 +8,8 @@ List of tables in this application:
 * Objects
 * Operations
 * Roles_Permissions
+* Sessions
+* Sessions_Roles
 
 Audit section:
 * Audits
